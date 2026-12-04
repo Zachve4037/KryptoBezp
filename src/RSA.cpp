@@ -22,7 +22,7 @@ BigInt eulerPhi(BigInt p, BigInt q) {
 }
 
 BigInt extendedGcd(BigInt a, BigInt b,
-                   BigInt& x, BigInt& y) {
+                   BigInt &x, BigInt &y) {
     if (b == 0) {
         x = 1;
         y = 0;
@@ -87,7 +87,7 @@ BigInt pollardRho(BigInt n) {
     }
 }
 
-bool factorize(BigInt n, BigInt& p, BigInt& q) {
+bool factorize(BigInt n, BigInt &p, BigInt &q) {
     BigInt factor = pollardRho(n);
 
     if (factor == 0 || factor == n) {
@@ -132,7 +132,7 @@ int main() {
 
     for (int i = 0; i < 4; ++i) {
         std::cout << "\n========== PRIKLAD " << i + 1
-             << " ==========" << std::endl;
+                << " ==========" << std::endl;
 
         BigInt n = examples[i].n;
         BigInt e = examples[i].e;
