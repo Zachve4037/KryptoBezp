@@ -5,8 +5,11 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+include_directories("C:/_Projects/_libraries/boost_1_92_0/boost_1_92_0")
+
 add_executable(KryptoBezp src/VigenersCiphre.cpp
-        src/eratosten_sieve.cpp)
+        src/eratosten_sieve.cpp
+        src/RSA.cpp)
 target_compile_definitions(KryptoBezp PRIVATE
         DEFAULT_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
 
