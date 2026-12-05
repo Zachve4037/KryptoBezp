@@ -7,8 +7,6 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 include_directories("C:/_Projects/_libraries/boost_1_92_0/boost_1_92_0")
 
-find_package(OpenSSL REQUIRED)
-
 add_executable(KryptoBezp
         src/VigenersCiphre.cpp
         src/eratosten_sieve.cpp
